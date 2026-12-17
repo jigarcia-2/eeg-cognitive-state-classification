@@ -4,6 +4,8 @@
 
 This project builds a full signal processing pipeline, from raw multichannel EEG to interpretable features and supervised classification. Final project for Signal Processing, MSc in Data Science (ITBA), 2026.
 
+📄 **[Read the full report (PDF, Spanish)](report.pdf)**
+
 ![Relative spectral power by channel and condition](02_relative_power_heatmap.png)
 
 ## Why it matters

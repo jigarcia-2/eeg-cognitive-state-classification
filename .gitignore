@@ -1,0 +1,12 @@
+# Raw recordings
+data/
+*.csv
+*.edf
+*.gdf
+*.xdf
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
